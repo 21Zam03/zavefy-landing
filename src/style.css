@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap");
+@import "tailwindcss";
+
+/*
+ * Zavefy design tokens — sourced from zavefy-landing-page.jsx.
+ * Exposed as CSS variables (used in components via inline/arbitrary values)
+ * and mirrored into the Tailwind v4 theme so utilities like `bg-primary`,
+ * `text-muted`, `border-hairline` etc. are available everywhere.
+ */
+:root {
+  --color-ink: #14171c;
+  --color-paper: #f7f7f5;
+  --color-border: #e1e1dc;
+  --color-muted: #6b6f76;
+
+  --color-primary: #2554e0;
+  --color-primary-dark: #1b3fb0;
+  --color-primary-soft: #e7edfc;
+
+  --color-green: #2e6b4f;
+  --color-green-soft: #e7f1eb;
+
+  --color-whatsapp: #25d366;
+  --color-whatsapp-soft: #e8fbf0;
+
+  --color-gold: #946200;
+  --color-gold-soft: #fbf0da;
+
+  --color-purple: #7c4fb0;
+  --color-purple-soft: #f2eafb;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+@theme {
+  --color-ink: var(--color-ink);
+  --color-paper: var(--color-paper);
+  --color-hairline: var(--color-border);
+  --color-muted: var(--color-muted);
+
+  --color-primary: var(--color-primary);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-primary-soft: var(--color-primary-soft);
+
+  --color-brand-green: var(--color-green);
+  --color-brand-green-soft: var(--color-green-soft);
+
+  --color-whatsapp: var(--color-whatsapp);
+  --color-whatsapp-soft: var(--color-whatsapp-soft);
+
+  --color-gold: var(--color-gold);
+  --color-gold-soft: var(--color-gold-soft);
+
+  --color-purple: var(--color-purple);
+  --color-purple-soft: var(--color-purple-soft);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
