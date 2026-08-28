@@ -10,11 +10,11 @@ import { STEPS } from "../../data/content";
           Así de simple
         </p>
         <h2 class="font-display text-3xl font-bold md:text-4xl">
-          Empieza a vender en menos de 10 minutos
+          Cómo trabajamos
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+      <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-4">
         <div v-for="s in STEPS" :key="s.n" class="text-center md:text-left">
           <div
             class="mx-auto mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-primary font-display font-bold text-white md:mx-0"

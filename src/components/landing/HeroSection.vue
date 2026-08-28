@@ -11,36 +11,39 @@ import { ArrowRight, Check, Sparkles, TrendingUp, DollarSign } from "@lucide/vue
       <span
         class="mb-5 inline-flex items-center gap-1.5 rounded-full border border-hairline bg-white px-3 py-1.5 text-xs font-semibold text-primary"
       >
-        <Sparkles :size="12" /> Hecho para bodegas y minimarkets del Perú
+        <Sparkles :size="12" /> Zavefy · Software & Technology
       </span>
       <h1 class="font-display text-4xl font-bold leading-tight md:text-5xl">
-        El sistema de ventas que hace crecer tu negocio, no solo lo registra.
+        Software que transforma ideas en soluciones.
       </h1>
       <p class="mx-auto mt-5 max-w-xl text-base text-muted md:text-lg">
-        Punto de venta, inventario, catálogo con WhatsApp y reportes — todo en un solo lugar,
-        pensado para que una bodega pueda convertirse en una cadena.
+        Desarrollamos software para negocios y productos digitales que simplifican procesos y
+        ayudan a crecer.
       </p>
       <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
         <a
-          href="#precios"
+          href="#pos"
           class="flex items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3.5 font-display text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
         >
-          Empieza gratis hoy <ArrowRight :size="16" />
+          Conocer Zavefy POS <ArrowRight :size="16" />
         </a>
         <a
-          href="#producto"
+          href="#desarrollo"
           class="flex items-center justify-center gap-2 rounded-lg border-[1.5px] border-hairline bg-white px-6 py-3.5 font-display text-sm font-semibold text-ink transition-colors hover:bg-paper"
         >
-          Ver cómo funciona
+          Desarrollar mi proyecto
         </a>
       </div>
       <p class="mt-4 flex items-center justify-center gap-1.5 text-xs text-muted">
-        <Check :size="13" class="text-brand-green" /> Sin tarjeta de crédito · Cancela cuando quieras
+        <Check :size="13" class="text-brand-green" /> Sin compromisos · Respuesta rápida por WhatsApp
       </p>
     </div>
 
     <!-- Product screenshot -->
     <div class="relative mx-auto mt-16 max-w-5xl">
+      <p class="mb-4 text-center text-xs font-semibold tracking-[0.06em] text-muted uppercase">
+        Uno de nuestros productos: Zavefy POS
+      </p>
       <div
         class="absolute inset-x-6 -top-6 -bottom-6 -z-10 rounded-[2rem] opacity-70 blur-3xl md:-inset-x-10"
         style="background: radial-gradient(60% 60% at 50% 40%, var(--color-primary-soft) 0%, transparent 100%)"
@@ -88,6 +91,17 @@ import { ArrowRight, Check, Sparkles, TrendingUp, DollarSign } from "@lucide/vue
           <p class="text-[10px] text-muted">Boleta B001-113 · hace instantes</p>
         </div>
         <span class="font-mono text-xs font-bold text-brand-green">+S/26.69</span>
+      </div>
+
+      <div class="mt-8 flex justify-center">
+        <a
+          href="https://app.zavefy.com/demo"
+          target="_blank"
+          rel="noopener"
+          class="flex items-center gap-2 rounded-lg bg-primary px-7 py-3.5 font-display text-sm font-semibold text-white shadow-lg transition-transform hover:scale-[1.03] hover:bg-primary-dark"
+        >
+          Probar demo <ArrowRight :size="16" />
+        </a>
       </div>
     </div>
   </section>

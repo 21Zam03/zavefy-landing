@@ -27,18 +27,18 @@ function initials(name) {
         <div
           v-for="t in TESTIMONIALS"
           :key="t.name"
-          class="rounded-2xl border border-hairline bg-white p-6"
+          class="flex h-full flex-col rounded-2xl border border-hairline bg-white p-6"
         >
-          <div class="mb-4 flex gap-0.5">
+          <div class="mb-4 flex h-3.5 gap-0.5">
             <Star
-              v-for="i in t.rating"
+              v-for="i in t.rating || 0"
               :key="i"
               :size="14"
               fill="var(--color-gold)"
               class="text-gold"
             />
           </div>
-          <p class="mb-5 text-sm text-ink">&ldquo;{{ t.quote }}&rdquo;</p>
+          <p class="mb-5 flex-1 text-sm text-ink">&ldquo;{{ t.quote }}&rdquo;</p>
           <div class="flex items-center gap-3">
             <span
               class="flex h-9 w-9 items-center justify-center rounded-full bg-primary-soft font-display text-xs font-semibold text-primary"

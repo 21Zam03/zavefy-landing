@@ -2,8 +2,10 @@
 import { ref } from "vue";
 import { Menu, X } from "@lucide/vue";
 import { NAV_LINKS } from "../../data/content";
+import { whatsappLink } from "../../config/contact";
 
 const navOpen = ref(false);
+const ctaLink = whatsappLink("Hola, quiero conocer más sobre Zavefy");
 </script>
 
 <template>
@@ -14,7 +16,7 @@ const navOpen = ref(false);
         <span class="font-display text-lg font-bold text-primary">Zavefy</span>
       </a>
 
-      <nav class="hidden items-center gap-8 text-sm font-medium md:flex">
+      <nav class="hidden items-center gap-6 text-sm font-medium lg:flex">
         <a
           v-for="link in NAV_LINKS"
           :key="link.href"
@@ -25,18 +27,20 @@ const navOpen = ref(false);
         </a>
       </nav>
 
-      <div class="hidden items-center gap-3 md:flex">
-        <a href="https://app.zavefy.com" target="_blank" class="text-sm font-medium text-ink">Iniciar sesión</a>
+      <div class="hidden items-center gap-3 lg:flex">
+        <a href="https://app.zavefy.com" target="_blank" class="text-sm font-medium text-ink">Ingresar a Zavefy POS</a>
         <a
-          href="#precios"
+          :href="ctaLink"
+          target="_blank"
+          rel="noopener"
           class="rounded-lg bg-primary px-4 py-2.5 font-display text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
         >
-          Prueba gratis
+          Hablar por WhatsApp
         </a>
       </div>
 
       <button
-        class="text-ink md:hidden"
+        class="text-ink lg:hidden"
         type="button"
         aria-label="Abrir menú"
         @click="navOpen = !navOpen"
@@ -46,7 +50,7 @@ const navOpen = ref(false);
       </button>
     </div>
 
-    <div v-if="navOpen" class="flex flex-col gap-4 border-t border-hairline px-5 pb-5 md:hidden">
+    <div v-if="navOpen" class="flex flex-col gap-4 border-t border-hairline px-5 pb-5 lg:hidden">
       <a
         v-for="link in NAV_LINKS"
         :key="link.href"
@@ -56,13 +60,17 @@ const navOpen = ref(false);
       >
         {{ link.label }}
       </a>
-      <a href="#" class="text-sm font-medium text-ink" @click="navOpen = false">Iniciar sesión</a>
+      <a href="https://app.zavefy.com" target="_blank" class="text-sm font-medium text-ink" @click="navOpen = false">
+        Ingresar a Zavefy POS
+      </a>
       <a
-        href="#precios"
+        :href="ctaLink"
+        target="_blank"
+        rel="noopener"
         class="rounded-lg bg-primary px-4 py-2.5 text-center font-display text-sm font-semibold text-white"
         @click="navOpen = false"
       >
-        Prueba gratis
+        Hablar por WhatsApp
       </a>
     </div>
   </header>

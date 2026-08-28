@@ -13,10 +13,10 @@ import { FOOTER_LINKS } from "../../data/content";
             <span class="font-display font-bold text-primary">Zavefy</span>
           </div>
           <p class="max-w-xs text-sm text-muted">
-            El sistema de ventas e inventario para bodegas y minimarkets que quieren crecer.
+            Software para negocios y productos digitales. Creadores de Zavefy POS.
           </p>
           <p class="mt-4 flex items-center gap-1.5 text-xs text-muted">
-            <ShieldCheck :size="13" /> Pago seguro · Datos encriptados
+            <ShieldCheck :size="13" /> Datos encriptados
           </p>
         </div>
 
