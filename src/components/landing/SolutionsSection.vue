@@ -13,7 +13,7 @@ const icons = { Globe, Smartphone, SlidersHorizontal, Layers };
           Zavefy | Software & Technology
         </p>
         <h2 class="font-display text-3xl font-bold md:text-4xl">
-          Desarrollamos software para negocios
+          Desarrollamos software para negocios y profesionales
         </h2>
         <p class="mt-4 text-base text-muted">
           Sistemas web, aplicaciones móviles, software a medida y productos digitales propios.

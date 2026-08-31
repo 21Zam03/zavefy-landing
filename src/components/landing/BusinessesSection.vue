@@ -1,8 +1,8 @@
 <script setup>
-import { Store, ShoppingCart, Briefcase } from "@lucide/vue";
+import { Store, ShoppingCart, Briefcase, Laptop } from "@lucide/vue";
 import { BUSINESS_TYPES } from "../../data/content";
 
-const icons = { Store, ShoppingCart, Briefcase };
+const icons = { Store, ShoppingCart, Briefcase, Laptop };
 </script>
 
 <template>
@@ -13,11 +13,11 @@ const icons = { Store, ShoppingCart, Briefcase };
           Para quién es
         </p>
         <h2 class="font-display text-3xl font-bold md:text-4xl">
-          Pensado para negocios que quieren crecer
+          Pensado para negocios y profesionales que quieren crecer
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 gap-5 sm:grid-cols-3">
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         <div
           v-for="b in BUSINESS_TYPES"
           :key="b.title"

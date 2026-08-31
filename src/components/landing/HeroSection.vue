@@ -17,8 +17,8 @@ import { ArrowRight, Check, Sparkles, TrendingUp, DollarSign } from "@lucide/vue
         Software que transforma ideas en soluciones.
       </h1>
       <p class="mx-auto mt-5 max-w-xl text-base text-muted md:text-lg">
-        Desarrollamos software para negocios y productos digitales que simplifican procesos y
-        ayudan a crecer.
+        Desarrollamos software para negocios y profesionales independientes, y productos
+        digitales que simplifican procesos y ayudan a crecer.
       </p>
       <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
         <a

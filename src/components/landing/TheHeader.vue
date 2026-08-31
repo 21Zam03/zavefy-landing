@@ -33,7 +33,7 @@ const ctaLink = whatsappLink("Hola, quiero conocer más sobre Zavefy");
           :href="ctaLink"
           target="_blank"
           rel="noopener"
-          class="rounded-lg bg-primary px-4 py-2.5 font-display text-sm font-semibold text-white transition-colors hover:bg-primary-dark"
+          class="rounded-lg bg-whatsapp px-4 py-2.5 font-display text-sm font-semibold text-white transition-colors hover:brightness-90"
         >
           Hablar por WhatsApp
         </a>
@@ -67,7 +67,7 @@ const ctaLink = whatsappLink("Hola, quiero conocer más sobre Zavefy");
         :href="ctaLink"
         target="_blank"
         rel="noopener"
-        class="rounded-lg bg-primary px-4 py-2.5 text-center font-display text-sm font-semibold text-white"
+        class="rounded-lg bg-whatsapp px-4 py-2.5 text-center font-display text-sm font-semibold text-white"
         @click="navOpen = false"
       >
         Hablar por WhatsApp

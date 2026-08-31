@@ -11,10 +11,12 @@ import TestimonialsSection from "./components/landing/TestimonialsSection.vue";
 import FaqSection from "./components/landing/FaqSection.vue";
 import FinalCta from "./components/landing/FinalCta.vue";
 import TheFooter from "./components/landing/TheFooter.vue";
+import WhatsAppFloatButton from "./components/landing/WhatsAppFloatButton.vue";
 </script>
 
 <template>
   <div class="bg-white font-body text-ink">
+    <WhatsAppFloatButton />
     <TheHeader />
     <HeroSection />
     <SolutionsSection />

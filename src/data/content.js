@@ -15,7 +15,7 @@ export const SOLUTIONS = [
   {
     icon: "Globe",
     title: "Sistemas Web",
-    desc: "Soluciones web modernas adaptadas a las necesidades de cada negocio.",
+    desc: "Soluciones web modernas adaptadas a las necesidades de cada negocio o profesional.",
     color: "var(--color-primary)",
     bg: "var(--color-primary-soft)",
   },
@@ -117,6 +117,12 @@ export const BUSINESS_TYPES = [
     title: "Pequeños negocios",
     desc: "Digitaliza tus ventas y tu inventario, sin importar el rubro en el que operes.",
   },
+  {
+    icon: "Laptop",
+    emoji: "💻",
+    title: "Profesionales independientes",
+    desc: "Impulsa tu trabajo con una solución digital hecha a tu medida: web, catálogo o sistema propio.",
+  },
 ];
 
 export const DEV_SERVICES = [
@@ -214,7 +220,7 @@ export const TESTIMONIALS = [
 export const FAQS = [
   {
     q: "¿Qué es Zavefy?",
-    a: "Zavefy es una marca de software enfocada en crear soluciones digitales para negocios. Contamos con productos propios como Zavefy POS y también desarrollamos sistemas web, aplicaciones móviles y software a medida.",
+    a: "Zavefy es una marca de software enfocada en crear soluciones digitales para negocios y profesionales independientes. Contamos con productos propios como Zavefy POS y también desarrollamos sistemas web, aplicaciones móviles y software a medida.",
   },
   {
     q: "¿Necesito internet todo el tiempo para usar Zavefy POS?",
@@ -230,7 +236,7 @@ export const FAQS = [
   },
   {
     q: "¿Zavefy solo desarrolla el POS o también hace proyectos a medida?",
-    a: "Zavefy POS es uno de nuestros productos. También desarrollamos sistemas web, aplicaciones móviles y software a medida para negocios con necesidades propias, sin importar el rubro.",
+    a: "Zavefy POS es uno de nuestros productos. También desarrollamos sistemas web, aplicaciones móviles y software a medida para negocios y profesionales independientes con necesidades propias, sin importar el rubro.",
   },
   {
     q: "¿Puedo solicitar una demostración?",
